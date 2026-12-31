@@ -5,164 +5,165 @@
 [![Release](https://img.shields.io/github/release/anjok07/ultimatevocalremovergui.svg)](https://github.com/anjok07/ultimatevocalremovergui/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/anjok07/ultimatevocalremovergui/total.svg)](https://github.com/anjok07/ultimatevocalremovergui/releases)
 
-## About
+## 關於本專案
 
-Ultimate Vocal Remover (UVR) separates a song into its parts, such as vocals, instrumental, drums and bass. It uses state-of-the-art AI models and runs entirely on your own computer. It's free and open source.
+Ultimate Vocal Remover（UVR）可將歌曲分離為各個音軌，例如人聲、伴奏、鼓與貝斯。它採用最先進的 AI 模型，且完全在你的本機電腦上運作，免費且開源。
 
-UVR6 is a complete rewrite of UVR5. It has a new interface, a Download Center with models from across the community, new networks, new Audio Tools, and a Finished Results window where you can listen to your stems and mix them before you save them.
+UVR6 是 UVR5 的完全重寫版本，帶來全新介面、集結社群模型的下載中心（Download Center）、新式神經網路架構、全新的音訊工具（Audio Tools），以及「完成結果（Finished Results）」視窗，讓你在儲存前先試聽並混音各個分軌。
 
-- **Support the Project**
-    - [Donate](https://www.buymeacoffee.com/uvr5)
+- **贊助本專案**
+    - [贊助（Donate）](https://www.buymeacoffee.com/uvr5)
 
-## What's New
+## 新增功能
 
-- **A New Interface.** Rebuilt from the ground up, with themes and accessibility options built in.
-- **Finished Results.** Listen to your stems, mute and solo them, and mix them before you save anything. Practice mode lets you loop a part and change its key.
-- **A New Download Center.** Every model in one table. Sort it, search it, and see what each model is for before you download it.
-- **New Architectures.** BS-Roformer, Mel-Band Roformer, SpatialFormer, DeFormer, SCNet, Bandit, Apollo and more, next to MDX-Net, VR and Demucs.
-- **Ensemble With Model Weights.** Run several models on the same song, blend their results, and let one model count more than the others.
-- **Audio Tools.** Fourteen tools in one place, from Time Stretch and Matchering to AutoMashup and Audio to MIDI.
-- **More Graphics Cards.** NVIDIA cards from the GTX 900 series up to the RTX 50 series, AMD Radeon, and Intel Arc.
-- **Seven Languages.** English, Spanish, French, Chinese (Simplified), Korean, Brazilian Portuguese and Japanese, the Help Guide included. You can also install a language someone else made.
-- **A Command Line Tool.** `UVR_CLI.exe` separates songs from a script, without opening the window.
+- **全新介面**：從零重新打造，內建佈景主題與無障礙選項。
+- **完成結果**：在儲存之前，即可試聽各個分軌、靜音（Mute）與獨奏（Solo），並進行混音。「練習模式」還可讓你循環播放特定片段並升降調。
+- **全新下載中心**：將所有模型整合在同一張表格中，支援排序、搜尋，下載前即可查看各模型的用途。
+- **全新模型架構**：除了原有的 MDX-Net、VR 與 Demucs 之外，新增支援 BS-Roformer、Mel-Band Roformer、SpatialFormer、DeFormer、SCNet、Bandit、Apollo 等架構。
+- **支援權重的模型融合（Ensemble）**：在同一首歌曲上執行多個模型並融合結果，還能為不同模型設定權重比例。
+- **音訊工具（Audio Tools）**：將 14 種工具集中於一處，從時間伸縮（Time Stretch）、Matchering 到 AutoMashup 與音訊轉 MIDI（Audio to MIDI）應有盡有。
+- **支援更多顯示卡**：涵蓋 NVIDIA GTX 900 系列至 RTX 50 系列、AMD Radeon 與 Intel Arc。
+- **內建七國語言**：包含英文、西班牙文、法文、簡體中文、韓文、巴西葡萄牙文與日文（含說明指南），同時支援自行安裝他人製作的語言包。
+- **命令列工具**：`UVR_CLI.exe` 可透過腳本直接分離歌曲，無須開啟圖形視窗。
 
-## Download
+## 下載
 
-All downloads are on the [release page](https://github.com/Anjok07/ultimatevocalremovergui/releases/latest).
+所有版本皆可於 [發行頁面（Release page）](https://github.com/Anjok07/ultimatevocalremovergui/releases/latest) 下載。
 
 ### Windows
 
-UVR6 needs a 64-bit version of Windows 10 or Windows 11. Pick the installer that matches your graphics card:
+UVR6 需要 64 位元的 Windows 10 或 Windows 11，請依你的顯示卡選擇對應的安裝檔：
 
-| Installer | Graphics Cards |
+| 安裝檔 | 支援顯示卡 |
 |---|---|
-| **UVR6** | NVIDIA GeForce GTX 900 series up to RTX 40 series. Also the one to pick if your computer has no supported graphics card. UVR then runs on the processor. |
-| **UVR6 for RTX 50 Series** | NVIDIA GeForce RTX 50 series |
-| **UVR6 for AMD Radeon** | AMD Radeon RX 7000 and RX 9000 series |
-| **UVR6 DirectML** | Older AMD Radeon cards (RX 400 up to RX 6000 series) and Intel Arc, on Windows 10 version 2004 or newer |
+| **UVR6** | NVIDIA GeForce GTX 900 系列至 RTX 40 系列。若電腦沒有支援的顯示卡，也請選擇此版本（UVR 將改用處理器 CPU 運作）。 |
+| **UVR6 for RTX 50 Series** | NVIDIA GeForce RTX 50 系列 |
+| **UVR6 for AMD Radeon** | AMD Radeon RX 7000 與 RX 9000 系列 |
+| **UVR6 DirectML** | 較舊的 AMD Radeon 顯示卡（RX 400 至 RX 6000 系列）與 Intel Arc，需 Windows 10 版本 2004 或更新版本 |
 
-Please Note:
-- If you pick an installer that doesn't match your card, Setup tells you which one does before anything is installed.
-- One model comes with every installer, so you can separate a song right away. You download the others you want from the Download Center inside UVR6, so plan for extra disk space.
-- Please only download UVR from this page or from one of our official websites: [uvr6.ai](https://uvr6.ai), [ultimatevocalremover.com](https://ultimatevocalremover.com) and [ultimatevocalremover.ai](https://ultimatevocalremover.ai). Those are the only official downloads.
+注意事項：
+- 若你選錯了與顯示卡不符的安裝檔，安裝程式會在正式安裝前提醒你應該改用哪一個版本。
+- 每個安裝檔皆內建一個預設模型，讓你安裝完就能立即分離歌曲；其餘模型可透過 UVR6 內的下載中心取得，請預留額外的硬碟空間。
+- 請僅從本頁面或我們的官方網站下載 UVR：[uvr6.ai](https://uvr6.ai)、[ultimatevocalremover.com](https://ultimatevocalremover.com) 與 [ultimatevocalremover.ai](https://ultimatevocalremover.ai)。這些是僅有的官方下載來源。
 
 ### Mac
 
-UVR6 for Mac comes as two apps. Pick the one that matches your Mac:
+Mac 版 UVR6 提供兩種應用程式，請依你的 Mac 機型選擇：
 
-| Download | Macs | macOS |
+| 下載項目 | 適用 Mac | macOS 版本需求 |
 |---|---|---|
-| **UVR6 for Apple Silicon** (the arm64 file) | Macs with an M1 chip or newer | Ventura 13.4 or newer |
-| **UVR6 for Intel** (the x86_64 file) | Macs with an Intel processor | Monterey 12 or newer |
+| **UVR6 for Apple Silicon**（arm64 檔案） | 配備 M1 晶片或更新晶片的 Mac | Ventura 13.4 或更新版本 |
+| **UVR6 for Intel**（x86_64 檔案） | 配備 Intel 處理器的 Mac | Monterey 12 或更新版本 |
 
-macOS stops UVR6 the first time you open it, because it isn't signed with Apple yet. [How to open it](docs/INSTALLATION.md#mac).
+由於目前尚未經過 Apple 簽章，首次開啟時 macOS 會阻擋 UVR6。請參閱 [如何開啟應用程式](docs/INSTALLATION.md#mac)。
 
 ### Linux
 
-Coming after the Mac version.
+將於 Mac 版本之後推出。
 
-### Looking for UVR5?
+### 尋找 UVR5？
 
-UVR v5.6 is still available for anyone who wants to keep using it. You can have UVR5 and UVR6 installed side by side. Installing UVR6 does not remove or change UVR5.
+UVR v5.6 仍持續提供給想繼續使用的使用者。你可以同時並存安裝 UVR5 與 UVR6，安裝 UVR6 不會移除或更動 UVR5。
 
-- [UVR v5.6 downloads for Windows, Mac and Linux](https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6)
-- [UVR v5.6 source code](https://github.com/Anjok07/ultimatevocalremovergui/tree/uvr5)
+- [UVR v5.6 下載（Windows、Mac、Linux）](https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6)
+- [UVR v5.6 原始碼](https://github.com/Anjok07/ultimatevocalremovergui/tree/uvr5)
 
-## Learn More
+## 了解更多
 
-The Help Guide inside UVR6 has been greatly extended. It explains every option: what it does, when to use it, and what to pick when you're unsure. That's why this page doesn't repeat it. To open it, click the question mark button in UVR6 or press F1. You can also hover over any option for a short description.
+UVR6 內建的說明指南（Help Guide）已大幅擴充，詳細解釋每個選項的功能、使用時機，以及不確定時該怎麼選，因此本頁面不再重複贅述。點擊 UVR6 內的問號按鈕或按下 F1 即可開啟，也可以將滑鼠游標停留在任何選項上檢視簡短說明。
 
-- [Installation](docs/INSTALLATION.md): which installer to pick, the Windows warning, and your first start.
-- [Features](docs/FEATURES.md): a short tour of what UVR6 can do.
-- [Audio Tools](docs/AUDIO_TOOLS.md): the fourteen tools, and how to get the Audio to MIDI model.
-- [Command Line](docs/COMMAND_LINE.md): every `UVR_CLI` command, with examples.
-- [Troubleshooting](docs/TROUBLESHOOTING.md): the logs, GPU Safe Mode, and how to report an issue.
-- [Building From Source](docs/BUILDING_FROM_SOURCE.md): for developers.
+- [安裝指南（Installation）](docs/INSTALLATION.md)：安裝檔選擇、Windows 警告說明與首次啟動步驟。
+- [功能簡介（Features）](docs/FEATURES.md)：快速瀏覽 UVR6 的各項功能。
+- [音訊工具（Audio Tools）](docs/AUDIO_TOOLS.md)：14 種工具的說明，以及如何取得音訊轉 MIDI 模型。
+- [命令列（Command Line）](docs/COMMAND_LINE.md)：完整的 `UVR_CLI` 指令與範例。
+- [疑難排解（Troubleshooting）](docs/TROUBLESHOOTING.md)：日誌檔、GPU 安全模式與問題回報方式。
+- [從原始碼建置（Building From Source）](docs/BUILDING_FROM_SOURCE.md)：供開發者參考。
 
-## Privacy: When UVR Goes Online
+## 隱私權：UVR 何時會連線？
 
-Your audio never leaves your computer. Every model runs on your own processor or graphics card. UVR has no account, no tracking, no analytics and no advertising, and it never sends your files, file names, folders, settings or anything about your hardware.
+你的音訊絕對不會離開你的電腦，所有模型都在你本機的處理器或顯示卡上運作。UVR 沒有帳號系統、無追蹤、無分析、無廣告，也絕對不會傳送你的檔案、檔名、資料夾、設定或任何硬體資訊。
 
-UVR does go online for a few things. Each one is a plain download: UVR asks for a file and sends nothing about you. The only thing UVR adds to a request is its own version (for example `UVR6/v6.0.3`). Like any download, the site that answers can see your IP address. Those sites are GitHub for almost everything, plus Hugging Face, Google Drive, Zenodo and Meta's file server for some models.
+UVR 僅會在少數情況下連網，且每次都只是單純的檔案下載，不會附帶任何與你有關的資料。唯一會附加在請求中的只有版本號（例如 `UVR6/v6.0.3`）。如同所有網路下載一樣，回應請求的伺服器會看到你的 IP 位址。這些伺服器幾乎都是 GitHub，部分模型則來自 Hugging Face、Google Drive、Zenodo 與 Meta 的檔案伺服器。
 
-**On its own, when UVR starts**
+**UVR 啟動時會自動執行的連線**
 
-| What | Why | How to turn it off |
+| 項目 | 用途 | 如何關閉 |
 | --- | --- | --- |
-| A short connection check to github.com | To know if the Download Center can be used | Start UVR with `--offline` |
-| The bulletin | News from the developer, shown in the Help Guide | Start UVR with `--offline` |
-| The update check | To tell you when a new version is out | Start UVR with `--offline` |
-| Model information tables | Keeps the settings UVR knows for each model up to date | Start UVR with `--offline` |
-| The daily count, once a day | So the developer can see roughly how many copies of UVR are opened each day. It downloads one tiny file and GitHub counts the download. No ID, nothing about you | Untick **Count this copy** on the General page |
+| 簡短檢查 github.com 連線 | 判斷下載中心是否可用 | 使用 `--offline` 參數啟動 UVR |
+| 公告（Bulletin） | 開發者最新消息，顯示於說明指南中 | 使用 `--offline` 參數啟動 UVR |
+| 更新檢查 | 有新版本推出時通知你 | 使用 `--offline` 參數啟動 UVR |
+| 模型資訊表 | 讓 UVR 掌握的各模型設定保持最新 | 使用 `--offline` 參數啟動 UVR |
+| 每日計數（每天一次） | 讓開發者大致了解每天開啟了多少份 UVR。原理是下載一個極小的檔案並由 GitHub 計算下載次數，不含任何 ID 或個人資訊 | 在「一般（General）」頁面取消勾選 **Count this copy** |
 
-**Only when you ask for it**
+**僅在你主動操作時連線**
 
-- **Download Center:** the model list when you open it, and the models you choose to download.
-- **Install from a Hugging Face link:** the files at the link you paste.
-- **Updates:** UVR downloads a new version when you click **Download and Install**. It only does this on its own if you answered Yes to automatic updates. You can change that on the General page.
-- **Links:** Donate, Report a Problem and the links in the Help Guide open in your own browser.
+- **下載中心**：開啟時載入模型清單，以及下載你所選擇的模型。
+- **從 Hugging Face 連結安裝**：下載你貼上連結中的檔案。
+- **更新**：當你點擊 **下載並安裝（Download and Install）** 時下載新版本。僅在你同意自動更新時才會自動執行，可於「一般」頁面更改設定。
+- **外部連結**：贊助、回報問題以及說明指南中的連結，會以你自己的瀏覽器開啟。
 
-**What never happens**
+**絕對不會發生的事**
 
-- Crash reports and support logs are saved on your computer only. UVR never uploads them. If you choose to share one, you send it yourself.
-- Nothing is sent while you separate, convert or play audio.
+- 當機報告與支援日誌僅會儲存在你的本機電腦，UVR 絕不會自動上傳。若你要分享，需由你自行傳送。
+- 在分離、轉檔或播放音訊的過程中，不會傳送任何資料。
 
-With `--offline`, UVR contacts nothing at all, and everything except downloads works the same.
+加上 `--offline` 參數啟動後，UVR 將完全不會對外連線，除了下載之外的所有功能都能照常運作。
 
-## License
+## 授權條款
 
-The **Ultimate Vocal Remover** code is [MIT-licensed](LICENSE).
+**Ultimate Vocal Remover** 的程式碼採用 [MIT 授權條款](LICENSE)。
 
-Please Note:
-- The MIT license covers the UVR code only. It does not cover the libraries, programs, fonts, networks or models that UVR brings together. Each of those keeps its own license, set by its own authors. You can find every one of them, with their authors and licenses, in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-- The MIT license covers the code, not the name. The names **Ultimate Vocal Remover**, **UVR**, **UVR5** and **UVR6**, and the UVR logo, are not licensed for anyone else to use. You're welcome to build on the code, but please don't use these names or the logo for your own app, website, service or download page, or in any way that suggests it's official or made by us. Our only official websites are [uvr6.ai](https://uvr6.ai), [ultimatevocalremover.com](https://ultimatevocalremover.com) and [ultimatevocalremover.ai](https://ultimatevocalremover.ai). UVR is free, so any other site that uses the UVR name or charges for it is not ours. The one exception is UVR Online (uvronline.app), an independent site that uses the UVR name with permission.
-- The models in the Download Center come from many people across the community. Please check each model's license before using it in your own work, and credit its authors.
-- For all third-party application developers who wish to use UVR's code or models, please honor the MIT license by providing credit to UVR and its developers.
+注意事項：
+- MIT 授權僅涵蓋 UVR 本身的程式碼，不涵蓋 UVR 所整合的函式庫、程式、字型、神經網路架構或模型。這些項目各自保留其原作者所訂定的授權條款，完整清單、作者與授權可於 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 檢視。
+- MIT 授權僅涵蓋程式碼，不含名稱。**Ultimate Vocal Remover**、**UVR**、**UVR5**、**UVR6** 等名稱以及 UVR 標誌皆未授權給他人使用。歡迎基於程式碼進行開發，但請勿將這些名稱或標誌用於你自己的應用程式、網站、服務或下載頁面，或以任何方式暗示該專案為官方或由我們製作。我們僅有的官方網站為 [uvr6.ai](https://uvr6.ai)、[ultimatevocalremover.com](https://ultimatevocalremover.com) 與 [ultimatevocalremover.ai](https://ultimatevocalremover.ai)。UVR 是免費軟體，任何其他使用 UVR 名稱或收費的網站皆非官方所有。唯一例外是經授權使用 UVR 名稱的獨立網站 UVR Online（uvronline.app）。
+- 下載中心內的模型來自社群中的眾多作者。在將模型用於你自己的作品之前，請確認該模型的授權條款並標註原作者。
+- 若第三方應用程式開發者希望使用 UVR 的程式碼或模型，請遵守 MIT 授權，註明來源自 UVR 及其開發者。
 
-## Credits
+## 致謝
 
-- **Core Developer**
+- **核心開發者**
     - [Anjok07](https://github.com/anjok07)
 
-- ⭐ **Special Thanks**
-    - [aufr33](https://github.com/aufr33): co-developed UVR5 and trained many of the models UVR is known for. UVR wouldn't be what it is without aufr33.
+- ⭐ **特別感謝**
+    - [aufr33](https://github.com/aufr33)：共同開發 UVR5，並訓練了許多讓 UVR 聞名的模型。沒有 aufr33 就不會有今天的 UVR。
 
-- **Testers**
-    - Thank you to everyone who tested UVR6 before its release, starting with becruily and isling.
+- **測試人員**
+    - 感謝所有在 UVR6 發布前參與測試的夥伴，特別感謝 becruily 與 isling。
 
-- **Translations**
-    - [KB-FW](https://github.com/KB-FW): translated UVR6 into Korean. Thank you!
+- **翻譯貢獻**
+    - [KB-FW](https://github.com/KB-FW)：將 UVR6 翻譯成韓文，非常感謝！
 
-- **UVR5 Credits**
-    - [ZFTurbo](https://github.com/ZFTurbo): created and trained the MDX23C models.
-    - [DilanBoskan](https://github.com/DilanBoskan): your contributions at the start of this project were essential to the success of UVR. Thank you!
-    - [Bas Curtiz](https://www.youtube.com/user/bascurtiz): designed the official UVR logo, icon, banner and splash screen, for UVR5 and UVR6.
-    - [tsurumeso](https://github.com/tsurumeso): developed the original VR Architecture code.
-    - [Kuielab & Woosung Choi](https://github.com/kuielab): developed the original MDX-Net AI code.
-    - [Adefossez & Demucs](https://github.com/facebookresearch/demucs): developed the original Demucs AI code.
-    - [KimberleyJSN](https://github.com/KimberleyJensen): advised and aided the implementation of the training scripts for MDX-Net and Demucs. Thank you!
-    - [Hv](https://github.com/NaJeongMo/Colab-for-MDX_B): helped implement chunks into the MDX-Net AI code. Thank you!
+- **UVR5 致謝名單**
+    - [ZFTurbo](https://github.com/ZFTurbo)：建立並訓練 MDX23C 模型。
+    - [DilanBoskan](https://github.com/DilanBoskan)：你在專案初期的貢獻對 UVR 的成功至關重要，非常感謝！
+    - [Bas Curtiz](https://www.youtube.com/user/bascurtiz)：為 UVR5 與 UVR6 設計官方標誌、圖示、橫幅與啟動畫面。
+    - [tsurumeso](https://github.com/tsurumeso)：開發原始 VR Architecture 程式碼。
+    - [Kuielab & Woosung Choi](https://github.com/kuielab)：開發原始 MDX-Net AI 程式碼。
+    - [Adefossez & Demucs](https://github.com/facebookresearch/demucs)：開發原始 Demucs AI 程式碼。
+    - [KimberleyJSN](https://github.com/KimberleyJensen)：提供建議並協助實作 MDX-Net 與 Demucs 的訓練腳本，非常感謝！
+    - [Hv](https://github.com/NaJeongMo/Colab-for-MDX_B)：協助在 MDX-Net AI 程式碼中實作分段（chunks）處理，非常感謝！
+
 <details>
-  <summary>Networks and Research</summary>
+  <summary>神經網路與研究論文</summary>
 
-UVR6 runs these networks. Thank you to their authors.
+UVR6 支援執行以下神經網路架構，感謝所有原作者。
 
 - [vocal-remover (VR Architecture)](https://github.com/tsurumeso/vocal-remover): tsurumeso
 - [KUIELab MDX-Net](https://github.com/kuielab/mdx-net): KUIELab and Woosung Choi
 - [Demucs](https://github.com/facebookresearch/demucs): Alexandre Defossez and Meta Platforms, Inc.
-- [Music Source Separation Training](https://github.com/ZFTurbo/Music-Source-Separation-Training): Roman Solovyev (ZFTurbo). The training and reference code for MDX23C, Roformer, SCNet and Bandit.
-- [BS-RoFormer and Mel-Band RoFormer](https://github.com/lucidrains/BS-RoFormer): Phil Wang (lucidrains), after the papers by ByteDance
-- [DeFormer](https://github.com/facebookresearch/DeFormer): Or Tal and Yossi Adi (Meta). UVR6 runs DeFormer models with its own code.
-- [SCNet](https://github.com/starrytong/SCNet): Weinan Tong (starrytong) and co-authors
+- [Music Source Separation Training](https://github.com/ZFTurbo/Music-Source-Separation-Training): Roman Solovyev (ZFTurbo) — MDX23C、Roformer、SCNet 與 Bandit 的訓練與參考程式碼。
+- [BS-RoFormer and Mel-Band RoFormer](https://github.com/lucidrains/BS-RoFormer): Phil Wang (lucidrains)，依 ByteDance 論文實作。
+- [DeFormer](https://github.com/facebookresearch/DeFormer): Or Tal and Yossi Adi (Meta) — UVR6 以自有程式碼執行 DeFormer 模型。
+- [SCNet](https://github.com/starrytong/SCNet): Weinan Tong (starrytong) 與共同作者
 - [Bandit](https://github.com/kwatcharasupat/bandit): Karn N. Watcharasupat
 - [Bandit v2](https://github.com/kwatcharasupat/bandit-v2): Karn N. Watcharasupat, Chih-Wei Wu and Iroro Orife
 - [Dynamic Band Splitting (DBS-BSRNN)](https://github.com/JusperLee/Dynamic-Band-Splitting): Kai Li (JusperLee)
 - [SubRoformer](https://github.com/ArchiMickey/SubRoformer): ArchiMickey
 - [Music source separation (ViT Mel RoFormer reference)](https://github.com/qiuqiangkong/music_source_separation): Qiuqiang Kong
 - [Apollo](https://github.com/JusperLee/Apollo): Kai Li (JusperLee)
-- [MedleyVox](https://github.com/jeonchangbin49/MedleyVox): Chang-Bin Jeon and co-authors
-- [AudioSR](https://github.com/haoheliu/versatile_audio_super_resolution): Haohe Liu and co-authors
-- [UniverSR](https://github.com/woongzip1/UniverSR): Woongjib Choi and co-authors
+- [MedleyVox](https://github.com/jeonchangbin49/MedleyVox): Chang-Bin Jeon 與共同作者
+- [AudioSR](https://github.com/haoheliu/versatile_audio_super_resolution): Haohe Liu 與共同作者
+- [UniverSR](https://github.com/woongzip1/UniverSR): Woongjib Choi 與共同作者
 - [Historical recordings denoiser](https://github.com/eloimoliner/bwe_historical_recordings): Eloi Moliner and Vesa Välimäki
 - [Matchering](https://github.com/sergree/matchering): Sergree
 - [MuScriptor](https://github.com/muscriptor/muscriptor): Simon Rouard, Michael Krause, Axel Roebel, Carl-Johann Simon-Gabriel and Alexandre Defossez
@@ -170,49 +171,49 @@ UVR6 runs these networks. Thank you to their authors.
 </details>
 
 <details>
-  <summary>Model Authors</summary>
+  <summary>模型作者</summary>
 
-The Download Center offers models from these authors. Thank you for sharing your work.
+下載中心提供來自以下作者的模型，感謝你們無私分享作品。
 
-- [ZFTurbo](https://github.com/ZFTurbo/Music-Source-Separation-Training): the MDX23C, SCNet and BS-Polarformer models, MVSep, and the training code many of the newer networks follow.
-- viperx: BS-Roformer and Mel-Band Roformer vocal models.
-- [Kimberley Jensen](https://huggingface.co/KimberleyJSN/melbandroformer): Kim Vocal 1 and 2, Kim Inst and MelBand Roformer Kim.
-- [unwa](https://huggingface.co/pcunwa): BS-Roformer and Mel-Band Roformer models.
-- [Gabox](https://huggingface.co/GaboxR67/MelBandRoformers): Mel-Band Roformer models.
-- jarredou: DrumSep, with aufr33, and the BigShifts method.
-- becruily: Mel-Band Roformer Deux.
-- Lew: the Apollo Universal and Vocal Enhancer models.
-- [JusperLee](https://github.com/JusperLee/Apollo): the Apollo MP3 restoration model.
-- [anvuew](https://huggingface.co/anvuew): BS-Roformer karaoke and dereverb models.
-- [gilliaan](https://huggingface.co/gilliaan/Stereoize-Models): the SpatialFormer network and its models, and the Duality and Stereoize models.
-- wesleyr36: the phantom centre and similarity models.
-- [Lambda001](https://huggingface.co/Lambda001/BandSplitPolarFormers): BS-Polarformer solo voice models.
-- [XLANCE Lab](https://huggingface.co/chenxie95/xlance-msr-ckpt): the xlance MSR models.
-- [GiantAILab](https://huggingface.co/GiantAILab/YingMusic-SVC): BS-Roformer Karaoke 3 Stem.
-- FoxJoy: de-echo, de-reverb and denoise models.
-- drypaint: VR6 bass and soprano models.
-- aname: SCNet Huge 4 Stem.
-- [Cyru5](https://huggingface.co/Cyru5/MedleyVox): MedleyVox vocal weights.
-- [pitbulldale305](https://huggingface.co/pitbulldale305/pitbull_UniverSR_EDM_epoch206): a UniverSR checkpoint for EDM.
+- [ZFTurbo](https://github.com/ZFTurbo/Music-Source-Separation-Training)：MDX23C、SCNet 與 BS-Polarformer 模型、MVSep，以及許多新架構所依循的訓練程式碼。
+- viperx：BS-Roformer 與 Mel-Band Roformer 人聲模型。
+- [Kimberley Jensen](https://huggingface.co/KimberleyJSN/melbandroformer)：Kim Vocal 1 與 2、Kim Inst 與 MelBand Roformer Kim。
+- [unwa](https://huggingface.co/pcunwa)：BS-Roformer 與 Mel-Band Roformer 模型。
+- [Gabox](https://huggingface.co/GaboxR67/MelBandRoformers)：Mel-Band Roformer 模型。
+- jarredou：與 aufr33 合作的 DrumSep，以及 BigShifts 方法。
+- becruily：Mel-Band Roformer Deux。
+- Lew：Apollo Universal 與 Vocal Enhancer 模型。
+- [JusperLee](https://github.com/JusperLee/Apollo)：Apollo MP3 修復模型。
+- [anvuew](https://huggingface.co/anvuew)：BS-Roformer 卡拉 OK 與去殘響（dereverb）模型。
+- [gilliaan](https://huggingface.co/gilliaan/Stereoize-Models)：SpatialFormer 架構與其模型，以及 Duality 和 Stereoize 模型。
+- wesleyr36：幻象中置（phantom centre）與相似度（similarity）模型。
+- [Lambda001](https://huggingface.co/Lambda001/BandSplitPolarFormers)：BS-Polarformer 獨唱人聲模型。
+- [XLANCE Lab](https://huggingface.co/chenxie95/xlance-msr-ckpt)：xlance MSR 模型。
+- [GiantAILab](https://huggingface.co/GiantAILab/YingMusic-SVC)：BS-Roformer Karaoke 3 Stem。
+- FoxJoy：去回音（de-echo）、去殘響（de-reverb）與降噪（denoise）模型。
+- drypaint：VR6 貝斯與女高音模型。
+- aname：SCNet Huge 4 Stem。
+- [Cyru5](https://huggingface.co/Cyru5/MedleyVox)：MedleyVox 人聲權重。
+- [pitbulldale305](https://huggingface.co/pitbulldale305/pitbull_UniverSR_EDM_epoch206)：專為 EDM 訓練的 UniverSR 檢查點。
 
 </details>
 
-## Missing a Credit?
+## 有遺漏致謝嗎？
 
-UVR is built on the work of a lot of people, and I want every one of them credited. If a model, a feature or a method in UVR is missing its credit, or a credit is wrong, please let me know!
+UVR 建構在許多人的心血之上，我希望每位貢獻者都能獲得應有的署名。如果 UVR 中的任何模型、功能或方法遺漏了致謝，或是資訊有誤，請通知我！
 
-Please send me a pull request that adds the name to the [Credits](#credits) above, with a link to the work. Tell me what it's for and where it comes from, and I'll add it here and to the credits in UVR.
+請發送 Pull Request，將名稱新增至上方的 [致謝（Credits）](#致謝) 區塊並附上相關連結，說明其用途與來源，我便會將其加入此處與 UVR 程式內的致謝名單中。
 
-## Contributing
+## 參與貢獻
 
-- For anyone interested in the ongoing development of **Ultimate Vocal Remover**, please send us a pull request, and we will review it.
-- This project is 100% open source and free for anyone to use and modify as they wish.
-- We only maintain the development and support for the **Ultimate Vocal Remover** application itself. Models from the community are supported by their own authors.
+- 歡迎任何對持續開發 **Ultimate Vocal Remover** 有興趣的夥伴發送 Pull Request，我們將會進行審閱。
+- 本專案 100% 開源且免費，任何人皆可依需求自由使用與修改。
+- 我們僅負責維護 **Ultimate Vocal Remover** 應用程式本身的開發與支援；社群提供的模型則由各模型原作者負責支援。
 
-## Development History
+## 開發歷程
 
-The development update that led up to UVR6 is in [Issue 2399](https://github.com/Anjok07/ultimatevocalremovergui/issues/2399).
+促成 UVR6 誕生的開發進度更新紀錄位於 [Issue 2399](https://github.com/Anjok07/ultimatevocalremovergui/issues/2399)。
 
-## References
+## 參考文獻
 
 - [1] Takahashi et al., "Multi-scale Multi-band DenseNets for Audio Source Separation", https://arxiv.org/pdf/1706.09588.pdf
