@@ -2053,9 +2053,9 @@ After each run, the console prints a report and warns you if the two tracks didn
 Two or three good models are usually enough. Going past four or five rarely improves the result.
 Note: Saved Ensembles lets you save and load whole ensembles. The output options are on the Ensemble page of the Settings Guide.</source>
         <translation>Ensemble 會用你勾選的每個模型處理這首歌，然後把它們各自得到的每個分軌（分離出的每個部分，比如人聲）合併起來。不同模型犯的錯誤不同，所以合併後的結果通常比其中任何一個都乾淨。每個模型都要運行一次，所以耗時更長。
-1. 主分軌對：選擇 Ensemble 要輸出哪些分軌，例如人聲/伴奏。
+1. 主分軌配對：選擇 Ensemble 要輸出哪些分軌，例如人聲/伴奏。
 2. Ensemble 算法：選擇各個版本如何合併。
-3. 可用模型：勾選兩個或更多模型。列表中只顯示能輸出你所選分軌對的模型。
+3. 可用模型：勾選兩個或更多模型。列表中只顯示能輸出你所選分軌配對的模型。
 4. 點擊“開始處理”。如果還缺什麼，控制項下方會有一行字告訴你。
 通常兩三個好模型就夠了。超過四五個，結果很少會更好。
 注意：“已保存的 Ensemble”可以保存和載入整套 Ensemble。輸出選項位於“設置指南”的“Ensemble”頁面。</translation>
@@ -3460,7 +3460,7 @@ Note: Model names, file names and the technical names of settings are never tran
     <message>
         <location filename="uvr6\constants.py" line="219"/>
         <source>Choose Stem Pair</source>
-        <translation>選擇分軌對</translation>
+        <translation>選擇分軌配對</translation>
     </message>
     <message>
         <location filename="uvr6\ui\help_topics.py" line="1367"/>
@@ -5203,7 +5203,7 @@ Note for UVR5 users: Max Spec, Min Spec and Average are now called Maximum Spect
 - 最小：保留最安靜的版本。更乾淨，但聽起來可能單薄或發悶。
 - 中值：保留中間值，所以只有一個模型犯的錯誤會被剔除。它需要三個或更多模型。只有兩個時，結果與“平均”相同。
 - 平均：把所有版本平均混合。穩妥而均衡的選擇。
-對於分軌對，第一個算法合併第一個分軌，第二個算法合併另一個。預設值“最大頻譜 / 最小頻譜”力求得到飽滿的人聲和乾淨的伴奏。
+對於分軌配對，第一個算法合併第一個分軌，第二個算法合併另一個。預設值“最大頻譜 / 最小頻譜”力求得到飽滿的人聲和乾淨的伴奏。
 注意：“4 分軌 Ensemble”和“多分軌 Ensemble”對所有分軌使用同一種算法。
 UVR5 用戶請注意：Max Spec、Min Spec 和 Average 現在分別叫作“最大頻譜”、“最小頻譜”和“平均波形”。</translation>
     </message>
@@ -5368,7 +5368,7 @@ Note: A wrong value shows up as silence, noise or an error. The page you downloa
     <message>
         <location filename="uvr6\ui\help_topics.py" line="1381"/>
         <source>Ensemble Mode runs two or more models on the same song and merges their results, which usually sounds cleaner than any single model. Choose a stem pair, a way to merge and the models.</source>
-        <translation>“Ensemble 模式”會用兩個或更多模型處理同一首歌，並合併它們的結果，通常比任何單個模型聽起來更乾淨。選擇一個分軌對、一種合併方式和要用的模型。</translation>
+        <translation>“Ensemble 模式”會用兩個或更多模型處理同一首歌，並合併它們的結果，通常比任何單個模型聽起來更乾淨。選擇一個分軌配對、一種合併方式和要用的模型。</translation>
     </message>
     <message>
         <location filename="uvr6/ui/strings.py" line="163"/>
@@ -7913,7 +7913,7 @@ What to know:
         <location filename="uvr6/ui/strings.py" line="78"/>
         <location filename="uvr6/ui/strings.py" line="311"/>
         <source>MAIN STEM PAIR</source>
-        <translation>主分軌對</translation>
+        <translation>主分軌配對</translation>
     </message>
     <message>
         <location filename="uvr6\ui\panels\separation.py" line="72"/>
@@ -8031,7 +8031,7 @@ You can choose from 2 to 100. The time grows with the number.</source>
     <message>
         <location filename="uvr6\ui\help_topics.py" line="1396"/>
         <source>Main Stem Pair</source>
-        <translation>主分軌對</translation>
+        <translation>主分軌配對</translation>
     </message>
     <message>
         <location filename="uvr6\ui\player\automashup_window.py" line="1056"/>
@@ -12261,7 +12261,7 @@ Start Processing in the main window saves the same remix.</source>
 - Save Ensemble: saves the current setup under a name you give it.
 - Clear Selection(s): unticks every model.
 Note for UVR5 users: Saved ensembles from UVR5 load without any changes. UVR5 called this list Ensemble Options.</source>
-        <translation>“已保存的 Ensemble”列出你保存過的 Ensemble。已保存的 Ensemble 會記住分軌對、算法和勾選的模型。
+        <translation>“已保存的 Ensemble”列出你保存過的 Ensemble。已保存的 Ensemble 會記住分軌配對、算法和勾選的模型。
 - 選擇一個名稱，即可載入那個 Ensemble。
 - 保存 Ensemble：用你取的名字保存當前的設置。
 - 清除選擇：取消勾選所有模型。
@@ -15284,7 +15284,7 @@ Note: The detection can mix up a key with its relative key (A minor and C major 
 - Right click the list and choose Model Weights to make a model count more than the others. Each ticked model has a slider from 1 to 10. A model with a weight of 2 counts twice, the same as adding its output two times. The weight shows before the model's name. Double click a slider to put it back to 1.
 Note: An ensemble needs at least two models.
 Note: Weights only count with the Average algorithms. The others ignore them.</source>
-        <translation>列表中顯示所有能輸出所選分軌對的已安裝模型，旁邊標有它的架構（屬於哪種網路）。
+        <translation>列表中顯示所有能輸出所選分軌配對的已安裝模型，旁邊標有它的架構（屬於哪種網路）。
 - 點擊某一行，就能勾選或取消勾選。
 - 點擊星標可以把模型加入收藏。點擊星標不會勾選這一行。
 - 列表上方的文字會顯示已經勾選了多少個模型。
@@ -15630,7 +15630,7 @@ Note: The newer models (MDX23C, Roformer, SCNet and Bandit) have an Overlap sett
     <message>
         <location filename="uvr6\ui\help_topics.py" line="1481"/>
         <source>The models that can make the stem pair you chose. Tick two or more to combine them in the ensemble.</source>
-        <translation>能輸出你所選分軌對的模型。勾選兩個或更多，就能在 Ensemble 中把它們合併。</translation>
+        <translation>能輸出你所選分軌配對的模型。勾選兩個或更多，就能在 Ensemble 中把它們合併。</translation>
     </message>
     <message>
         <location filename="uvr6\ui\dialogs\model_config.py" line="521"/>
@@ -15775,11 +15775,11 @@ Please Note: ONNX Runtime is only used when the Segment Size is the model's own,
 - 4 Stem Ensemble: uses the four stem models and merges their drums, bass, other and vocals.
 - Multi-stem Ensemble: uses any model and merges whatever stems the chosen models have in common.
 The model list only shows models that can make the pair you chose.</source>
-        <translation>你選擇的分軌對決定了“可用模型”中會列出哪些模型，以及會保存哪些文件。
+        <translation>你選擇的分軌配對決定了“可用模型”中會列出哪些模型，以及會保存哪些文件。
 - 人聲/伴奏、其他/無其他、鼓/無鼓和貝斯/無貝斯：你會得到名稱裡的那個分軌，以及去掉它之後歌曲的其餘部分。
 - 4 分軌 Ensemble：使用四分軌模型，合併它們的鼓、貝斯、其他和人聲。
 - 多分軌 Ensemble：可以使用任何模型，合併所選模型共有的分軌。
-模型列表只顯示能輸出你所選分軌對的模型。</translation>
+模型列表只顯示能輸出你所選分軌配對的模型。</translation>
     </message>
     <message>
         <location filename="uvr6\ui\dialogs\dual_batch.py" line="387"/>
