@@ -386,13 +386,13 @@ RESOURCE_XMINUS_NOTE_TEXT = ('X-Minus 與 UVR Online (uvronline.app) 為信任�
 RESOURCE_FFMPEG_TITLE = 'FFmpeg'
 RESOURCE_FFMPEG_TEXT = ('UVR 依賴 FFmpeg 來處理非 WAV 格式的音訊檔案。\n'
                         '若您缺少 FFmpeg，請透過上方連結檢視安裝指南。')
-RESOURCE_RUBBERBAND_TITLE = 'Rubber Band Library'
+RESOURCE_RUBBERBAND_TITLE = 'Rubber Band 函式庫'
 RESOURCE_RUBBERBAND_TEXT = ('UVR 使用 Rubber Band 函式庫提供「時間拉伸」與「變調」工具。\n'
                             '詳細資訊請點擊上方連結查看。')
 RESOURCE_MATCHERING_TITLE = 'Matchering'
 RESOURCE_MATCHERING_TEXT = ('UVR 使用 Matchering 函式庫提供「Matchering」音訊工具。\n'
                             '詳細資訊請點擊上方連結查看。')
-RESOURCE_BMAC_TITLE = 'UVR 官方 BMAC'
+RESOURCE_BMAC_TITLE = '贊助 UVR（Buy Me a Coffee）'
 RESOURCE_BMAC_TEXT = '如果您希望贊助支持此專案，請點擊上方連結！'
 
 # ---- Help window: license ----
